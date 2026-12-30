@@ -12,7 +12,6 @@
 
 - 📫 How to reach me **senapaolo1627@gmail.com**
 
-- 📄 Know about my experiences [https://github.com/seanpaolo1627/seanpaolo1627/blob/main/OJT%20Resume.pdf](https://github.com/seanpaolo1627/seanpaolo1627/blob/main/OJT%20Resume.pdf)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
