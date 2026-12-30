@@ -10,13 +10,13 @@
 
 - 🌱 I’m currently learning **Laravel, Django, Vue.js**
 
-- 📫 How to reach me **seancameguing@gmail.com**
+- 📫 How to reach me **senapaolo1627@gmail.com**
 
 - 📄 Know about my experiences [https://github.com/seanpaolo1627/seanpaolo1627/blob/main/OJT%20Resume.pdf](https://github.com/seanpaolo1627/seanpaolo1627/blob/main/OJT%20Resume.pdf)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://fb.com/sean cameguing" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="sean cameguing" height="30" width="40" /></a>
+<a href="https://fb.com/sean" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="sean" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
